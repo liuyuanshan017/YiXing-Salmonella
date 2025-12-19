@@ -1,0 +1,82 @@
+feature,gene,non_unique_name,annotation,phi,p_value,n_both,labels,p_value_fdr,is_significant,display_label
+2315.1,group_1348,,putative signaling protein,0.3872748301266048,0.0001479395551964,14.0,ST Type:34,0.0003987085744502,True,signaling protein
+8331.6,group_1347,,putative signaling protein,0.3185152910494542,0.0018036063339665,29.0,Source:Patient_vs_Healthy,0.0035246169038585,True,signaling protein
+6215.4,group_1348,,putative signaling protein,0.3100992370830714,0.0023788570576531,28.0,Serotype:S. London,0.0045528364739773,True,signaling protein
+3020.0,group_3454,intA_2,Prophage integrase IntA,1.0,0.0,12.0,ST Type:11; Serotype:S. Enteritidis,0.0,True,$\mathit{intA}$
+6037.0,group_3454,intA_2,Prophage integrase IntA,1.0,0.0,12.0,ST Type:11,0.0,True,$\mathit{intA}$
+8743.5,group_4864,intA_2,Prophage integrase IntA,0.6956083436402524,9.390932476094347e-12,3.0,ST Type:155; ST Type:358,6.137864363460359e-11,True,$\mathit{intA}$
+8743.5,group_4846,intA_1,Prophage integrase IntA,0.7662224051759048,6.0285110237146e-14,3.0,ST Type:155; ST Type:358,5.065975650180336e-13,True,$\mathit{intA}$
+7099.4,group_3240,intA_3,Prophage integrase IntA,0.9386115999374768,0.0,41.0,ST Type:19; ST Type:34; Serotype:S. Typhimurium,0.0,True,$\mathit{intA}$
+8331.6,intQ,,Putative defective protein IntQ,0.3098089923916567,0.0024014057097231,31.0,Source:Patient_vs_Healthy,0.0045784665580994,True,$\mathit{intQ}$
+3020.0,group_3355,intQ,Putative defective protein IntQ,1.0,0.0,12.0,ST Type:11; Serotype:S. Enteritidis,0.0,True,$\mathit{intQ}$
+6037.0,group_3355,intQ,Putative defective protein IntQ,1.0,0.0,12.0,ST Type:11,0.0,True,$\mathit{intQ}$
+5967.2,group_3355,intQ,Putative defective protein IntQ,0.4751909633114914,3.225660355710147e-06,3.0,Serotype:S. Derby; Serotype:S. Enteritidis; Source:Patient_vs_Healthy,1.212654269063965e-05,True,$\mathit{intQ}$
+3020.0,rdgC_1,,Recombination-associated protein RdgC,1.0,0.0,12.0,ST Type:11; Serotype:S. Enteritidis,0.0,True,$\mathit{rdgC}$
+5967.2,rdgC_1,,Recombination-associated protein RdgC,0.4751909633114914,3.225660355710147e-06,3.0,Serotype:S. Derby; Serotype:S. Enteritidis; Source:Patient_vs_Healthy,1.212654269063965e-05,True,$\mathit{rdgC}$
+6037.0,rdgC_1,,Recombination-associated protein RdgC,1.0,0.0,12.0,ST Type:11,0.0,True,$\mathit{rdgC}$
+5967.2,group_1176,rhaT,L-rhamnose-proton symporter,0.4751909633114914,3.225660355710147e-06,3.0,Serotype:S. Derby; Serotype:S. Enteritidis; Source:Patient_vs_Healthy,1.212654269063965e-05,True,$\mathit{rhaT}$
+3020.0,group_1176,rhaT,L-rhamnose-proton symporter,1.0,0.0,12.0,ST Type:11; Serotype:S. Enteritidis,0.0,True,$\mathit{rhaT}$
+6037.0,group_1176,rhaT,L-rhamnose-proton symporter,1.0,0.0,12.0,ST Type:11,0.0,True,$\mathit{rhaT}$
+9243.1,dnaB_1,,Replicative DNA helicase,0.335117051934077,0.001025400584391,13.0,ST Type:19; ST Type:34,0.0021678659289451,True,$\mathit{dnaB}$
+5314.0,dnaB_1,,Replicative DNA helicase,0.4713319914389921,3.872854605346809e-06,14.0,ST Type:19; ST Type:34,1.445095001995078e-05,True,$\mathit{dnaB}$
+5342.4,dnaB_1,,Replicative DNA helicase,0.3579288055288587,0.000453237261039,12.0,Source:Patient_vs_Healthy,0.0010060760511411,True,$\mathit{dnaB}$
+9243.1,group_3598,,putative HTH-type transcriptional regulator,0.3279055040348499,0.0013144564958209,12.0,ST Type:19; ST Type:34,0.0026908014244031,True,HTH transcriptional regulator
+5342.4,group_3598,,putative HTH-type transcriptional regulator,0.3444121457476828,0.0007394022451824,11.0,Source:Patient_vs_Healthy,0.0015884043935175,True,HTH transcriptional regulator
+8331.6,group_2974,,putative HTH-type transcriptional regulator,0.3621665467845132,0.0003874423463563,29.0,Source:Patient_vs_Healthy,0.0008716363247611,True,HTH transcriptional regulator
+5314.0,group_3598,,putative HTH-type transcriptional regulator,0.462076081661482,5.971314003150319e-06,13.0,ST Type:19; ST Type:34,2.191307891064337e-05,True,HTH transcriptional regulator
+3997.5,cusS_2,,Sensor histidine kinase CusS,0.3591731620451782,0.0004329091638639,5.0,Serotype:S. Typhimurium,0.000964162948472,True,$\mathit{cusS}$
+6135.1,cusS_1,,Sensor histidine kinase CusS,0.363374017741613,0.0003703978971099,9.0,ST Type:19; ST Type:34; Serotype:S. Typhimurium,0.0008716363247611,True,$\mathit{cusS}$
+6135.1,cusS_2,,Sensor histidine kinase CusS,0.363374017741613,0.0003703978971099,9.0,ST Type:19; ST Type:34; Serotype:S. Typhimurium,0.0008716363247611,True,$\mathit{cusS}$
+6286.8,gatA_1,,PTS system galactitol-specific EIIA component,1.0,0.0,3.0,Serotype:S. Derby,0.0,True,$\mathit{gatA}$
+6286.8,group_5043,mngR_1,Mannosyl-D-glycerate transport/metabolism system repressor MngR,1.0,0.0,3.0,Serotype:S. Derby,0.0,True,$\mathit{mngR}$
+6286.8,group_1190,rocC,Amino-acid permease RocC,1.0,0.0,3.0,Serotype:S. Derby,0.0,True,$\mathit{rocC}$
+6286.8,rppH_1,,RNA pyrophosphohydrolase,1.0,0.0,3.0,Serotype:S. Derby,0.0,True,$\mathit{rppH}$
+6286.8,kbaY,,"D-tagatose-1,6-bisphosphate aldolase subunit KbaY",1.0,0.0,3.0,Serotype:S. Derby,0.0,True,$\mathit{kbaY}$
+6286.8,group_5042,,D-arabitol-phosphate dehydrogenase,1.0,0.0,3.0,Serotype:S. Derby,0.0,True,D-arab-P DH
+6286.8,xylB_1,,Xylulose kinase,1.0,0.0,3.0,Serotype:S. Derby,0.0,True,$\mathit{xylB}$
+6511.4,yceD_4,,General stress protein 16U,0.4330848481168842,2.202099651293921e-05,6.0,ST Type:19,6.957660825573209e-05,True,$\mathit{yceD}$
+6511.4,yceD_3,,General stress protein 16U,0.4330848481168842,2.202099651293921e-05,6.0,ST Type:19,6.957660825573209e-05,True,$\mathit{yceD}$
+6511.4,yceD_2,,General stress protein 16U,0.4330848481168842,2.202099651293921e-05,6.0,ST Type:19,6.957660825573209e-05,True,$\mathit{yceD}$
+6511.4,yceD_5,,General stress protein 16U,0.4330848481168842,2.202099651293921e-05,6.0,ST Type:19,6.957660825573209e-05,True,$\mathit{yceD}$
+7116.1,caf1M_1,,Chaperone protein caf1M,0.4725962658489187,3.648210963547172e-06,18.0,ST Type:19; ST Type:358; Serotype:S. Typhimurium; Source:Patient_vs_Healthy,1.3663711473959443e-05,True,$\mathit{caf1M}$
+8295.2,caf1M_2,,Chaperone protein caf1M,0.3182646783149738,0.001818702322391,3.0,ST Type:11,0.0035246169038585,True,$\mathit{caf1M}$
+6215.4,group_827,caf1M,Chaperone protein caf1M,0.3007312362987724,0.0032133805811054,10.0,Serotype:S. London,0.0059783824764752,True,$\mathit{caf1M}$
+7099.4,caf1M,,Chaperone protein caf1M,0.9386115999374768,0.0,41.0,ST Type:19; ST Type:34; Serotype:S. Typhimurium,0.0,True,$\mathit{caf1M}$
+7116.1,oadG_2,,Oxaloacetate decarboxylase gamma chain,0.488879134136194,1.6676660359316031e-06,20.0,ST Type:19; ST Type:358; Serotype:S. Typhimurium; Source:Patient_vs_Healthy,7.036565552454022e-06,True,$\mathit{oadG}$
+7099.4,oadG_3,,Oxaloacetate decarboxylase gamma chain,0.9386115999374768,0.0,41.0,ST Type:19; ST Type:34; Serotype:S. Typhimurium,0.0,True,$\mathit{oadG}$
+7099.4,group_3093,tfaE_2,Prophage tail fiber assembly protein TfaE,0.916201631583584,0.0,40.0,ST Type:19; ST Type:34; Serotype:S. Typhimurium,0.0,True,$\mathit{tfaE}$
+2315.1,group_5060,tfaE,Prophage tail fiber assembly protein TfaE,0.4340573661412155,2.110422004053536e-05,4.0,ST Type:34,6.957660825573209e-05,True,$\mathit{tfaE}$
+6511.4,group_3639,tfaE_1,Prophage tail fiber assembly protein TfaE,0.4330848481168842,2.202099651293921e-05,6.0,ST Type:19,6.957660825573209e-05,True,$\mathit{tfaE}$
+7099.4,symE_1,,Endoribonuclease SymE,0.9001536978993628,0.0,41.0,ST Type:19; ST Type:34; Serotype:S. Typhimurium,0.0,True,$\mathit{symE}$
+8448.6,group_5349,symE_2,Endoribonuclease SymE,0.7618527288259723,8.35997937542743e-14,8.0,ST Type:155; ST Type:358; Serotype:S. London; Source:Patient_vs_Healthy,5.992816756578801e-13,True,$\mathit{symE}$
+2315.1,group_2335,symE_1,Toxic protein SymE,0.4137032973149256,5.046823638299447e-05,7.0,ST Type:34,0.0001517841695729,True,$\mathit{symE}$
+8851.5,group_5311,symE_1,Toxic protein SymE,0.6489850462644123,2.0343016160495606e-10,8.0,ST Type:155; ST Type:358; Serotype:S. Derby; Source:Patient_vs_Healthy,1.2518779175689603e-09,True,$\mathit{symE}$
+8448.6,fljB_1,,Phase 2 flagellin,0.7733942739186589,3.519406988061746e-14,12.0,ST Type:155; ST Type:358; Serotype:S. London; Source:Patient_vs_Healthy,3.4673960473514737e-13,True,$\mathit{fljB}$
+5342.4,fljB,,Phase 2 flagellin,0.366973094812564,0.0003236605306441,20.0,Source:Patient_vs_Healthy,0.0007846315894403,True,$\mathit{fljB}$
+5426.7,fljB_2,,Phase 2 flagellin,0.4064694223485302,6.817382841939335e-05,4.0,ST Type:155; Serotype:S. London,0.0001990476742172,True,$\mathit{fljB}$
+8851.5,group_5288,xerC_1,Tyrosine recombinase XerC,0.5968491905238342,4.97806051935612e-09,7.0,ST Type:155; ST Type:358; Serotype:S. Derby; Source:Patient_vs_Healthy,2.4165342326971458e-08,True,$\mathit{xerC}$
+4909.1,group_5288,xerC_1,Tyrosine recombinase XerC,0.6078080037565888,2.596302950408358e-09,4.0,ST Type:155; Serotype:S. London,1.4072102712240422e-08,True,$\mathit{xerC}$
+8448.6,group_5288,xerC_1,Tyrosine recombinase XerC,0.7618527288259723,8.35997937542743e-14,8.0,ST Type:155; ST Type:358; Serotype:S. London; Source:Patient_vs_Healthy,5.992816756578801e-13,True,$\mathit{xerC}$
+6511.4,xerC_1,,Tyrosine recombinase XerC,0.4330848481168842,2.202099651293921e-05,6.0,ST Type:19,6.957660825573209e-05,True,$\mathit{xerC}$
+8851.5,group_5310,hsdS,Type-1 restriction enzyme EcoKI specificity protein,0.5968491905238342,4.97806051935612e-09,7.0,ST Type:155; ST Type:358; Serotype:S. Derby; Source:Patient_vs_Healthy,2.4165342326971458e-08,True,$\mathit{hsdS}$
+8448.6,group_5310,hsdS,Type-1 restriction enzyme EcoKI specificity protein,0.7618527288259723,8.35997937542743e-14,8.0,ST Type:155; ST Type:358; Serotype:S. London; Source:Patient_vs_Healthy,5.992816756578801e-13,True,$\mathit{hsdS}$
+4909.1,group_5310,hsdS,Type-1 restriction enzyme EcoKI specificity protein,0.6078080037565888,2.596302950408358e-09,4.0,ST Type:155; Serotype:S. London,1.4072102712240422e-08,True,$\mathit{hsdS}$
+4909.1,malI_2,,Maltose regulon regulatory protein MalI,0.6078080037565888,2.596302950408358e-09,4.0,ST Type:155; Serotype:S. London,1.4072102712240422e-08,True,$\mathit{malI}$
+8448.6,malI_2,,Maltose regulon regulatory protein MalI,0.7618527288259723,8.35997937542743e-14,8.0,ST Type:155; ST Type:358; Serotype:S. London; Source:Patient_vs_Healthy,5.992816756578801e-13,True,$\mathit{malI}$
+5426.7,group_5251,dinI_2,DNA damage-inducible protein I,0.350115188418455,0.0006026604184026,3.0,ST Type:155; Serotype:S. London,0.0013144174883372,True,$\mathit{dinI}$
+4909.1,group_5344,dinI_2,DNA damage-inducible protein I,0.6555045420483951,1.339603983296911e-10,4.0,ST Type:155; Serotype:S. London,8.320521635384538e-10,True,$\mathit{dinI}$
+8448.6,group_5344,dinI_2,DNA damage-inducible protein I,0.7086330225072262,3.834266237845441e-12,7.0,ST Type:155; ST Type:358; Serotype:S. London; Source:Patient_vs_Healthy,2.6626848873926672e-11,True,$\mathit{dinI}$
+6011.1,dinI_2,,DNA damage-inducible protein I,0.4112014725823147,5.603006880916528e-05,27.0,ST Type:34,0.0001672539367437,True,$\mathit{dinI}$
+5314.0,dinI_3,,DNA damage-inducible protein I,0.4529225348005185,9.091829370033722e-06,16.0,ST Type:19; ST Type:34,3.167884797921158e-05,True,$\mathit{dinI}$
+7116.1,sifA_1,,Secreted effector protein SifA,0.3907328900741673,0.0001289869668823,12.0,ST Type:19; ST Type:358; Serotype:S. Typhimurium; Source:Patient_vs_Healthy,0.00035146312502,True,$\mathit{sifA}$
+8851.5,sifA_1,,Secreted effector protein SifA,0.7209790009499027,1.6163737015517654e-12,14.0,ST Type:155; ST Type:358; Serotype:S. Derby; Source:Patient_vs_Healthy,1.1463643273416775e-11,True,$\mathit{sifA}$
+7116.1,group_1303,alsT_1,Amino-acid carrier protein AlsT,0.4282310899344848,2.71921330338154e-05,13.0,ST Type:19; ST Type:358; Serotype:S. Typhimurium; Source:Patient_vs_Healthy,8.457895189367154e-05,True,$\mathit{alsT}$
+8851.5,group_1303,alsT_1,Amino-acid carrier protein AlsT,0.6994424734563996,7.226219622680219e-12,14.0,ST Type:155; ST Type:358; Serotype:S. Derby; Source:Patient_vs_Healthy,5.000844029536484e-11,True,$\mathit{alsT}$
+7116.1,group_1021,yicJ_2,Inner membrane symporter YicJ,0.4451990691815787,1.288539994759308e-05,15.0,ST Type:19; ST Type:358; Serotype:S. Typhimurium; Source:Patient_vs_Healthy,4.427972490581815e-05,True,$\mathit{yicJ}$
+8851.5,group_1021,yicJ_2,Inner membrane symporter YicJ,0.670623180135797,5.0066395473891134e-11,15.0,ST Type:155; ST Type:358; Serotype:S. Derby; Source:Patient_vs_Healthy,3.251064641161762e-10,True,$\mathit{yicJ}$
+8851.5,lpxD_2,,UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase,0.6075057043583103,2.643743446384405e-09,14.0,ST Type:155; ST Type:358; Serotype:S. Derby; Source:Patient_vs_Healthy,1.4290505115591382e-08,True,$\mathit{lpxD}$
+7116.1,lpxD_2,,UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase,0.4451990691815787,1.288539994759308e-05,15.0,ST Type:19; ST Type:358; Serotype:S. Typhimurium; Source:Patient_vs_Healthy,4.427972490581815e-05,True,$\mathit{lpxD}$
+10865.8,ddrA_3,,Diol dehydratase-reactivating factor alpha subunit,0.53748384988657,1.3924265163112184e-07,6.0,ST Type:19; ST Type:34,6.093770312084106e-07,True,$\mathit{ddrA}$
+5314.0,group_469,ddrA_2,Diol dehydratase-reactivating factor alpha subunit,0.4541346594228089,8.603326605349793e-06,12.0,ST Type:19; ST Type:34,3.00290631949382e-05,True,$\mathit{ddrA}$
+5342.4,group_469,ddrA_2,Diol dehydratase-reactivating factor alpha subunit,0.3313264134943874,0.0011690628053044,10.0,Source:Patient_vs_Healthy,0.0024330131223818,True,$\mathit{ddrA}$
+7116.1,group_2219,ddrA_2,Diol dehydratase-reactivating factor alpha subunit,0.3796490652506364,0.0001993916772637,15.0,ST Type:19; ST Type:358; Serotype:S. Typhimurium; Source:Patient_vs_Healthy,0.0005035143365247,True,$\mathit{ddrA}$
